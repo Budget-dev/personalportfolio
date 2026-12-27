@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="/styles/main.css"/>
   <link rel="stylesheet" href="/styles/live-studio.css"/>
   <link rel="stylesheet" href="/styles/editorial.css"/>
+  <link rel="preload" as="image" href="/media/venkatesh-avatar.jpg?v=3"/>
   <link rel="preload" href="/marquee.js" as="script"/>
   <script src="/marquee.js" defer></script>
   <script src="/live-studio.js" defer></script>
@@ -94,7 +95,6 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
     </div>
     <div class="fl-live__actions">
       <a href="/project.html?site=spacenine" class="fl-live__btn">View case study →</a>
-      <a href="https://www.spaceninearchitects.com/" target="_blank" rel="noopener" class="fl-live__btn fl-live__btn--ghost" aria-label="Visit Spacenine Architects">↗</a>
     </div>
   </div>
 </article>
@@ -112,7 +112,7 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
           <button type="button" class="nx-cat" data-nx-cat="essential">Essential</button>
         </div>
       </div>
-      <button type="button" class="nx-bag" data-open-studio="nxtive" aria-label="Open NXTIVE interactive bag">Bag <b data-nx-bag-count>0</b></button>
+      <a href="/project.html?site=nxtive" class="nx-bag" aria-label="Open NXTIVE case study">Bag <b data-nx-bag-count>0</b></a>
     </div>
     <div class="nx-grid" data-nx-grid></div>
   </div>
@@ -123,7 +123,6 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
     </div>
     <div class="fl-live__actions">
       <a href="/project.html?site=nxtive" class="fl-live__btn">View case study →</a>
-      <a href="https://nxtive.in/" target="_blank" rel="noopener" class="fl-live__btn fl-live__btn--ghost" aria-label="Visit NXTIVE">↗</a>
     </div>
   </div>
 </article>
@@ -157,7 +156,6 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
     </div>
     <div class="fl-live__actions">
       <a href="/project.html?site=aquasafero" class="fl-live__btn">View case study →</a>
-      <a href="https://www.aquasafero.com/" target="_blank" rel="noopener" class="fl-live__btn fl-live__btn--ghost" aria-label="Visit AquaSafeRO">↗</a>
     </div>
   </div>
 </article>
@@ -171,7 +169,6 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
     </div>
     <div class="fl-live__actions">
       <a href="/project.html?site=sriudharchi" class="fl-live__btn">View case study →</a>
-      <a href="https://www.sriudharchienterprises.com/" target="_blank" rel="noopener" class="fl-live__btn fl-live__btn--ghost" aria-label="Visit Sri Udharchi Enterprises">↗</a>
     </div>
   </div>
 </article>
@@ -229,10 +226,7 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
   <div class="wl-top">
     <div>
       <div class="wl-eyebrow">Selected Archive · 15 Launches</div>
-      <h2 id="wall-title" class="wl-title">Websites, stores &amp; apps in motion.</h2>
-    </div>
-    <div class="wl-controls">
-      <button type="button" class="wl-pause" data-wl-pause aria-pressed="false">❚❚ Pause Motion</button>
+      <h2 id="wall-title" class="wl-title">Selected websites, stores &amp; apps.</h2>
     </div>
   </div>
   <div class="wl-viewport">
@@ -1093,31 +1087,6 @@ if (hl && ['u1','u2','u3','m'].includes(hl)) document.documentElement.dataset.hl
 </div> </div>
 </dialog>
 
-<dialog id="live-studio-dialog" class="studio-dlg" aria-label="Interactive website preview studio">
-  <div class="studio-top">
-    <div class="studio-switcher" data-studio-switcher aria-label="Switch website"></div>
-    <div class="studio-controls">
-      <div class="studio-vp" role="group" aria-label="Viewport size">
-        <button type="button" class="is-on" data-studio-vp="desktop">Desktop</button>
-        <button type="button" data-studio-vp="mobile">Mobile</button>
-      </div>
-      <a href="https://www.spaceninearchitects.com/" target="_blank" rel="noopener" class="studio-visit" data-studio-visit>Visit live ↗</a>
-      <button type="button" class="studio-close" data-studio-close aria-label="Close preview">✕</button>
-    </div>
-  </div>
-  <div class="studio-body">
-    <div class="studio-canvas">
-      <div class="studio-frame" data-studio-frame></div>
-    </div>
-    <aside class="studio-side">
-      <span class="fl-live__pill fl-live__pill--new" style="align-self:flex-start" data-studio-niche>Architecture</span>
-      <h3 data-studio-title>Spacenine Architects</h3>
-      <p data-studio-desc>Interactive preview inside Venkatesh Choppa’s portfolio.</p>
-      <div class="studio-log-title">Live Action Log</div>
-      <ul class="studio-log" data-studio-log></ul>
-    </aside>
-  </div>
-</dialog>
 
 </body>
 </html>
