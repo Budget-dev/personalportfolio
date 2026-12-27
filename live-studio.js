@@ -76,7 +76,7 @@
     if (s9Card) {
       s9Card.dataset.mode = mode;
       const lbl = s9Card.querySelector('[data-s9-label]');
-      if (lbl) lbl.textContent = mode === 'day' ? 'Daylight · Live 2s' : 'Night · Live 2s';
+      if (lbl) lbl.textContent = mode === 'day' ? 'Daylight' : 'Night';
     }
     const dlgS9 = document.querySelector('#live-studio-dialog [data-st-s9]');
     if (dlgS9) {
@@ -96,6 +96,9 @@
   }
 
   if (s9Card) {
+    let s9Hover = false;
+    s9Card.addEventListener('pointerenter', () => { s9Hover = true; });
+    s9Card.addEventListener('pointerleave', () => { s9Hover = false; });
     s9Card.querySelector('[data-s9-toggle]')?.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopPropagation();
@@ -103,9 +106,9 @@
     });
 
     setInterval(() => {
-      if (!state.s9Auto || document.hidden) return;
+      if (!state.s9Auto || document.hidden || s9Hover) return;
       applyS9Mode(state.s9Mode === 'day' ? 'night' : 'day', 'auto');
-    }, 2000);
+    }, 5000);
   }
 
   // -------------------------------------------------------------------------
@@ -227,16 +230,7 @@
       if (!cards.length) return;
       state.nxFocusIdx = (state.nxFocusIdx + 1) % cards.length;
       cards.forEach((c, i) => c.classList.toggle('is-active', i === state.nxFocusIdx));
-      const activeCard = cards[state.nxFocusIdx];
-      const addBtn = activeCard?.querySelector('.nx-add');
-      if (addBtn) {
-        addBtn.classList.add('is-firing');
-        setTimeout(() => {
-          addBtn.classList.remove('is-firing');
-          addToNxCart(addBtn.dataset.nxAdd, false);
-        }, 280);
-      }
-    }, 2400);
+    }, 4500);
   }
 
   // -------------------------------------------------------------------------
@@ -271,7 +265,7 @@
     setInterval(() => {
       if (document.hidden || aqHover) return;
       applyAqView((state.aqViewIdx + 1) % AQUA_VIEWS.length, false);
-    }, 2600);
+    }, 5000);
   }
 
   // -------------------------------------------------------------------------

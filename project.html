@@ -3,24 +3,23 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="theme-color" content="#f5f7fa"/>
+  <meta name="theme-color" content="#f6f7f9"/>
   <link rel="icon" href="/media/budgetdev-mark-dark.png" type="image/png"/>
   <link rel="stylesheet" href="/styles/project.css"/>
   <script src="/project.js" defer></script>
-  <title>Project Preview — Venkatesh Choppa</title>
+  <title>Case Study — Venkatesh Choppa</title>
 </head>
 <body>
   <header class="pj-bar">
     <div class="pj-bar__left">
-      <a href="/#work" class="pj-back" aria-label="Back to portfolio">← <span>Portfolio</span></a>
+      <a href="/#work" class="pj-back" aria-label="Back to portfolio">← <span>Work</span></a>
       <div class="pj-brand">
         <img src="/media/budgetdev-mark-dark.png" alt="BudgetDev"/>
         <span class="pj-brand__name" data-pj-name>Project</span>
-        <span class="pj-niche" data-pj-niche>Website</span>
       </div>
     </div>
 
-    <div class="pj-bar__center" role="group" aria-label="Preview layout mode">
+    <div class="pj-bar__center" role="group" aria-label="Device preview mode">
       <div class="pj-modes">
         <button type="button" class="pj-mode is-on" data-pj-mode="side">Side by Side</button>
         <button type="button" class="pj-mode" data-pj-mode="desktop">Desktop</button>
@@ -29,38 +28,51 @@
     </div>
 
     <div class="pj-bar__right">
-      <a href="/project.html?site=errol" class="pj-navbtn" data-pj-prev aria-label="Previous project">←</a>
-      <a href="/project.html?site=nxtive" class="pj-navbtn" data-pj-next aria-label="Next project">→</a>
+      <a href="/project.html?site=errol" class="pj-navbtn" data-pj-prev aria-label="Previous case study">←</a>
+      <a href="/project.html?site=nxtive" class="pj-navbtn" data-pj-next aria-label="Next case study">→</a>
       <a href="https://www.budgetdev.in/" target="_blank" rel="noopener" class="pj-visit" data-pj-visit>Visit live ↗</a>
     </div>
   </header>
 
   <main>
     <section class="pj-hero">
-      <div>
-        <div class="pj-hero__meta">
-          <span class="pj-index" data-pj-index>01 / 15</span>
-          <span class="pj-niche">Scroll inside either device to explore the full page</span>
+      <div class="pj-hero__top">
+        <div>
+          <div class="pj-kicker">
+            <span data-pj-index>01 / 15</span>
+            <span class="pj-kicker__dot">·</span>
+            <span data-pj-niche>Case Study</span>
+          </div>
+          <h1 class="pj-title" data-pj-title>Project Name</h1>
+          <p class="pj-desc" data-pj-desc>Full desktop and mobile showcase.</p>
         </div>
-        <h1 class="pj-title" data-pj-title>Project Name</h1>
-        <p class="pj-desc" data-pj-desc>Full desktop and mobile showcase.</p>
+        <div class="pj-tools" data-pj-tools>
+          <button type="button" class="pj-tool-btn" data-pj-expand>Expand Page</button>
+        </div>
       </div>
-      <div class="pj-tools" data-pj-tools>
-        <button type="button" class="pj-tool-btn" data-pj-expand>Expand Full Page</button>
-      </div>
+
+      <dl class="pj-facts" data-pj-facts>
+        <div class="pj-fact"><dt>Client</dt><dd data-fact-client>—</dd></div>
+        <div class="pj-fact"><dt>Discipline</dt><dd data-fact-discipline>—</dd></div>
+        <div class="pj-fact"><dt>Role</dt><dd>Design, Development &amp; Launch</dd></div>
+        <div class="pj-fact"><dt>Live URL</dt><dd data-fact-url>—</dd></div>
+      </dl>
     </section>
 
-    <section class="pj-stage-wrap" aria-label="Desktop and mobile full-page previews">
+    <section class="pj-stage-wrap" aria-label="Desktop and mobile views">
       <div class="pj-stage mode-side" data-pj-stage>
         <div class="pj-desktop-col">
           <div class="pj-col-label">
-            <span>Desktop View · 1280px</span>
-            <span>Scroll ↓</span>
+            <span>Desktop · 1280px</span>
+            <span>Scroll to inspect</span>
           </div>
           <div class="pj-browser">
             <div class="pj-browser__chrome">
               <div class="pj-dots"><i></i><i></i><i></i></div>
-              <div class="pj-urlbar">🔒 <span data-pj-url>website.com</span></div>
+              <div class="pj-urlbar">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                <span data-pj-url>website.com</span>
+              </div>
             </div>
             <div class="pj-browser__scroll" data-pj-desktop></div>
           </div>
@@ -68,15 +80,13 @@
 
         <div class="pj-phone-col">
           <div class="pj-col-label">
-            <span>Mobile View · 390px</span>
-            <span>Scroll ↓</span>
+            <span>Mobile · 390px</span>
+            <span>Scroll to inspect</span>
           </div>
           <div class="pj-phone">
             <div class="pj-phone__screen">
-              <div class="pj-phone__status">
-                <span>9:41</span>
-                <span class="pj-phone__notch" aria-hidden="true"></span>
-                <span>5G</span>
+              <div class="pj-phone__status" aria-hidden="true">
+                <span class="pj-phone__notch"></span>
               </div>
               <div class="pj-phone__scroll" data-pj-mobile></div>
             </div>
@@ -85,25 +95,48 @@
       </div>
     </section>
 
+    <section class="pj-story" aria-labelledby="story-title">
+      <div class="pj-story__head">
+        <div>
+          <div class="pj-story__eyebrow">How It Was Built</div>
+          <h2 id="story-title" class="pj-story__title">From direction to live deployment.</h2>
+        </div>
+      </div>
+      <div class="pj-story__grid" data-pj-story></div>
+    </section>
+
     <section class="pj-interactive" data-pj-interactive></section>
 
-    <section class="pj-info">
-      <div class="pj-info-card">
+    <section class="pj-cta-wrap">
+      <div class="pj-cta">
         <div>
-          <strong style="font-size:17px;letter-spacing:-0.02em">Built by Venkatesh Choppa · BudgetDev</strong>
-          <div class="pj-tags" data-pj-tags></div>
+          <h2 data-pj-cta-title>Planning something similar?</h2>
+          <p>Work directly with Venkatesh Choppa &amp; BudgetDev from concept to launch.</p>
         </div>
-        <a href="https://wa.me/918466006486" target="_blank" rel="noopener" class="pj-wa" data-pj-wa>Want a site like this? WhatsApp →</a>
+        <a href="https://wa.me/918466006486" target="_blank" rel="noopener" class="pj-wa" data-pj-wa>Start a conversation →</a>
       </div>
     </section>
   </main>
 
-  <nav class="pj-rail-wrap" aria-label="Switch between all 15 projects">
-    <div class="pj-rail-head">
-      <span>Browse all 15 project pages</span>
-      <span>Click any build to view Desktop &amp; Mobile</span>
+  <footer class="pj-next-wrap" aria-label="More case studies">
+    <div class="pj-next-inner">
+      <div class="pj-pair">
+        <a href="/project.html?site=errol" class="pj-pair-card" data-pj-pair-prev>
+          <span class="pj-pair-lbl">← Previous Case Study</span>
+          <span class="pj-pair-name" data-pj-pair-prev-name>Errol Aditya</span>
+        </a>
+        <a href="/project.html?site=nxtive" class="pj-pair-card pj-pair-card--next" data-pj-pair-next>
+          <span class="pj-pair-lbl">Next Case Study →</span>
+          <span class="pj-pair-name" data-pj-pair-next-name>NXTIVE</span>
+        </a>
+      </div>
+
+      <div class="pj-rail-head">
+        <span>Selected Work</span>
+        <span data-pj-rail-count>15 Case Studies</span>
+      </div>
+      <div class="pj-rail" data-pj-rail></div>
     </div>
-    <div class="pj-rail" data-pj-rail></div>
-  </nav>
+  </footer>
 </body>
 </html>

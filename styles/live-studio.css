@@ -317,8 +317,7 @@ html {
   height: 100%;
   object-fit: cover;
   object-position: center 42%;
-  transition: opacity 0.85s var(--studio-ease), transform 1.2s var(--studio-ease);
-  will-change: opacity, transform;
+  will-change: opacity;
 }
 
 .s9-layer--day {
@@ -327,17 +326,11 @@ html {
 
 .s9-layer--night {
   opacity: 0;
-  transform: scale(1.015);
-}
-
-.fl-live--spacenine[data-mode="night"] .s9-layer--day {
-  opacity: 0;
-  transform: scale(1.015);
+  transition: opacity 0.65s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .fl-live--spacenine[data-mode="night"] .s9-layer--night {
   opacity: 1;
-  transform: scale(1);
 }
 
 .s9-toggle {
