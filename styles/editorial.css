@@ -1,0 +1,403 @@
+/* ==========================================================================
+   Editorial Sections — Inspired by Quiet Luxury Studio Direction
+   1) #closely  ("WE WORK CLOSELY WITH OUR CLIENTS." + overhead handshake)
+   2) #wall     (Calm 4-column showcase wall + PAUSE MOTION control)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1) Close Collaboration Section (#closely)
+   -------------------------------------------------------------------------- */
+.cl-sec {
+  background: #ffffff;
+  color: #12151d;
+  padding: clamp(64px, 9vw, 128px) clamp(20px, 5vw, 64px);
+  overflow: hidden;
+}
+
+.cl-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.15fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+}
+
+.cl-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.cl-title {
+  margin: 0;
+  font-family: var(--font-sans, "Geist", sans-serif);
+  font-size: clamp(38px, 5.4vw, 76px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: #111318;
+}
+
+.cl-dot {
+  display: inline-block;
+  width: 0.16em;
+  height: 0.16em;
+  margin-left: 0.08em;
+  vertical-align: baseline;
+  background: #e53935;
+}
+
+.cl-sub {
+  margin: clamp(20px, 2.6vw, 30px) 0 0;
+  font-size: clamp(17px, 1.75vw, 24px);
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  color: #4f5664;
+  max-width: 440px;
+  font-weight: 400;
+}
+
+.cl-rule {
+  width: 72px;
+  height: 3px;
+  background: #e53935;
+  margin: clamp(22px, 2.8vw, 34px) 0;
+}
+
+.cl-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 22px 9px 9px;
+  border-radius: 14px;
+  background: #14161b;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  box-shadow: 0 14px 32px -16px rgba(17, 19, 24, 0.45);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease;
+}
+
+.cl-cta:hover {
+  background: #e53935;
+  transform: translateY(-2px);
+}
+
+.cl-cta__badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.cl-cta__badge img {
+  width: 19px;
+  height: 19px;
+  object-fit: contain;
+}
+
+.cl-link {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: #1f2430;
+  text-decoration: none;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #c5ccd8;
+  transition: color 0.24s ease, border-color 0.24s ease, gap 0.24s ease;
+}
+
+.cl-link:hover {
+  color: #e53935;
+  border-color: #e53935;
+  gap: 12px;
+}
+
+.cl-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cl-photo {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  display: block;
+  mix-blend-mode: multiply;
+  filter: contrast(1.06) brightness(1.04);
+  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 74%, transparent 100%);
+  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 74%, transparent 100%);
+}
+
+.cl-note {
+  position: absolute;
+  right: clamp(0px, 2vw, 24px);
+  bottom: clamp(4px, 3vw, 26px);
+  font-family: "Bradley Hand", "Segoe Print", "Chalkboard SE", Georgia, serif;
+  font-size: clamp(13px, 1.35vw, 18px);
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #1f2430;
+  transform: rotate(-11deg);
+  pointer-events: none;
+  opacity: 0.85;
+  text-align: left;
+}
+
+/* --------------------------------------------------------------------------
+   2) Calm Showcase Wall (#wall) — 4 columns, ultra-gentle motion, pause btn
+   -------------------------------------------------------------------------- */
+.wl-sec {
+  background: #f5f7fa;
+  border-top: 1px solid #e6ebf2;
+  border-bottom: 1px solid #e6ebf2;
+  padding: clamp(56px, 7vw, 88px) clamp(16px, 3.5vw, 40px);
+  position: relative;
+  overflow: hidden;
+}
+
+.wl-top {
+  max-width: 1360px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wl-eyebrow {
+  font-family: var(--font-mono, "Geist Mono", monospace);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b7485;
+  margin-bottom: 8px;
+}
+
+.wl-title {
+  margin: 0;
+  font-size: clamp(24px, 3.2vw, 38px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: #161922;
+}
+
+.wl-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wl-marquee-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono, "Geist Mono", monospace);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #7b8496;
+}
+
+.wl-pause {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid #d7dde8;
+  background: #fff;
+  color: #1f2430;
+  font-family: var(--font-mono, "Geist Mono", monospace);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+}
+
+.wl-pause:hover {
+  background: #161922;
+  border-color: #161922;
+  color: #fff;
+}
+
+.wl-viewport {
+  max-width: 1360px;
+  margin: 0 auto;
+  height: clamp(460px, 64svh, 640px);
+  overflow: hidden;
+  border-radius: 26px;
+  position: relative;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.wl-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.wl-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  will-change: transform;
+  animation: wl-drift-up 46s linear infinite;
+}
+
+.wl-col--rev {
+  animation-name: wl-drift-down;
+  animation-duration: 52s;
+}
+
+.wl-sec.is-paused .wl-col,
+.wl-viewport:hover .wl-col {
+  animation-play-state: paused;
+}
+
+@keyframes wl-drift-up {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+
+@keyframes wl-drift-down {
+  from { transform: translateY(-50%); }
+  to { transform: translateY(0); }
+}
+
+.wl-card {
+  position: relative;
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(22, 25, 34, 0.08);
+  box-shadow: 0 10px 28px -18px rgba(15, 23, 42, 0.22);
+  text-decoration: none;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.wl-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px -20px rgba(15, 23, 42, 0.28);
+}
+
+.wl-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.wl-card--tall img {
+  aspect-ratio: 4 / 3;
+}
+
+.wl-col:nth-child(2) { margin-top: 26px; }
+.wl-col:nth-child(4) { margin-top: 40px; }
+
+.wl-card__pill {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -44%);
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #161922;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px -10px rgba(15, 23, 42, 0.32);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.26s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wl-card:hover .wl-card__pill {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+.wl-card__cap {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(22, 25, 34, 0.78);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  font-family: var(--font-mono, "Geist Mono", monospace);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  opacity: 0;
+  transition: opacity 0.24s ease;
+}
+
+.wl-card:hover .wl-card__cap {
+  opacity: 1;
+}
+
+/* Updated Hero Editorial Portrait Crisp Framing */
+.hero-avatar,
+img[src*="venkatesh-avatar"] {
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .cl-inner {
+    grid-template-columns: 1fr;
+  }
+  .cl-note {
+    position: static;
+    transform: rotate(-4deg);
+    margin-top: 8px;
+    align-self: flex-end;
+  }
+  .cl-visual {
+    flex-direction: column;
+  }
+  .wl-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wl-col:nth-child(n+3) {
+    display: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .wl-viewport {
+    height: 440px;
+  }
+  .wl-marquee-tags {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wl-col {
+    animation: none !important;
+  }
+}
