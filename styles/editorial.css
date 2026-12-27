@@ -1,7 +1,7 @@
 /* ==========================================================================
-   Editorial Sections — Inspired by Quiet Luxury Studio Direction
-   1) #closely  ("WE WORK CLOSELY WITH OUR CLIENTS." + overhead handshake)
-   2) #wall     (Calm 4-column showcase wall + PAUSE MOTION control)
+   Editorial Sections — Quiet Luxury Studio Direction
+   1) #closely  (Transparent cutout + calm scroll-reveal animation, above footer)
+   2) #wall     (Calm 4-column staggered showcase wall + Pause Motion)
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -10,16 +10,17 @@
 .cl-sec {
   background: #ffffff;
   color: #12151d;
-  padding: clamp(64px, 9vw, 128px) clamp(20px, 5vw, 64px);
+  padding: clamp(72px, 9vw, 132px) clamp(20px, 5vw, 64px);
   overflow: hidden;
+  border-top: 1px solid #eef1f5;
 }
 
 .cl-inner {
   max-width: 1320px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.15fr);
-  gap: clamp(28px, 4vw, 56px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: clamp(32px, 4.5vw, 64px);
   align-items: center;
 }
 
@@ -33,7 +34,7 @@
 .cl-title {
   margin: 0;
   font-family: var(--font-sans, "Geist", sans-serif);
-  font-size: clamp(38px, 5.4vw, 76px);
+  font-size: clamp(38px, 5.2vw, 72px);
   font-weight: 400;
   line-height: 0.98;
   letter-spacing: -0.04em;
@@ -51,115 +52,144 @@
 }
 
 .cl-sub {
-  margin: clamp(20px, 2.6vw, 30px) 0 0;
-  font-size: clamp(17px, 1.75vw, 24px);
-  line-height: 1.4;
+  margin: clamp(20px, 2.6vw, 28px) 0 0;
+  font-size: clamp(16.5px, 1.65vw, 22px);
+  line-height: 1.45;
   letter-spacing: -0.015em;
   color: #4f5664;
-  max-width: 440px;
+  max-width: 430px;
   font-weight: 400;
 }
 
 .cl-rule {
-  width: 72px;
-  height: 3px;
+  width: 64px;
+  height: 2.5px;
   background: #e53935;
-  margin: clamp(22px, 2.8vw, 34px) 0;
+  margin: clamp(22px, 2.6vw, 32px) 0;
+  transform-origin: left center;
 }
 
+/* Calm, refined flat Start a project button (zero dizzy box/glow) */
 .cl-cta {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  padding: 9px 22px 9px 9px;
-  border-radius: 14px;
-  background: #14161b;
+  gap: 10px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  background: #161922;
   color: #fff;
   font-size: 15px;
   font-weight: 500;
   letter-spacing: -0.01em;
   text-decoration: none;
-  box-shadow: 0 14px 32px -16px rgba(17, 19, 24, 0.45);
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease;
+  transition: background-color 0.25s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .cl-cta:hover {
   background: #e53935;
-  transform: translateY(-2px);
-}
-
-.cl-cta__badge {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: #fff;
-  display: grid;
-  place-items: center;
-  flex: none;
-}
-
-.cl-cta__badge img {
-  width: 19px;
-  height: 19px;
-  object-fit: contain;
+  transform: translateY(-1px);
 }
 
 .cl-link {
-  margin-top: 22px;
+  margin-top: 20px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 14.5px;
+  font-size: 14px;
   font-weight: 500;
-  color: #1f2430;
+  color: #364152;
   text-decoration: none;
-  padding-bottom: 4px;
-  border-bottom: 1px solid #c5ccd8;
-  transition: color 0.24s ease, border-color 0.24s ease, gap 0.24s ease;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #d1d7e2;
+  transition: color 0.22s ease, border-color 0.22s ease, gap 0.22s ease;
 }
 
 .cl-link:hover {
-  color: #e53935;
-  border-color: #e53935;
-  gap: 12px;
+  color: #161922;
+  border-color: #161922;
+  gap: 11px;
 }
 
+/* True transparent cutout image — zero box, zero shadow */
 .cl-visual {
   position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
+  background: transparent;
 }
 
 .cl-photo {
   width: 100%;
-  max-width: 720px;
+  max-width: 660px;
   height: auto;
   display: block;
-  mix-blend-mode: multiply;
-  filter: contrast(1.06) brightness(1.04);
-  -webkit-mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 74%, transparent 100%);
-  mask-image: radial-gradient(ellipse 92% 90% at 50% 50%, #000 74%, transparent 100%);
+  background: transparent;
 }
 
 .cl-note {
   position: absolute;
-  right: clamp(0px, 2vw, 24px);
-  bottom: clamp(4px, 3vw, 26px);
+  right: clamp(0px, 1.5vw, 18px);
+  bottom: clamp(-6px, 1.5vw, 16px);
   font-family: "Bradley Hand", "Segoe Print", "Chalkboard SE", Georgia, serif;
-  font-size: clamp(13px, 1.35vw, 18px);
+  font-size: clamp(13px, 1.3vw, 17px);
   line-height: 1.25;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #1f2430;
-  transform: rotate(-11deg);
+  transform: rotate(-10deg);
   pointer-events: none;
   opacity: 0.85;
-  text-align: left;
+}
+
+/* Smooth Scroll-Reveal Animations on #closely (calm, GPU-composited) */
+.cl-sec [data-cl-anim] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.cl-sec .cl-rule[data-cl-anim] {
+  transform: scaleX(0);
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.18s, opacity 0.4s ease 0.18s;
+}
+
+.cl-sec .cl-photo[data-cl-anim] {
+  transform: translateY(26px) scale(0.96);
+  transition: opacity 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.14s,
+              transform 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.14s;
+}
+
+.cl-sec .cl-note[data-cl-anim] {
+  transform: rotate(-16deg) translateY(14px);
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.34s,
+              transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.34s;
+}
+
+.cl-sec.is-in [data-cl-anim] {
+  opacity: 1;
+  transform: translateY(0);
+}
+.cl-sec.is-in .cl-rule[data-cl-anim] {
+  opacity: 1;
+  transform: scaleX(1);
+}
+.cl-sec.is-in .cl-sub[data-cl-anim] { transition-delay: 0.1s; }
+.cl-sec.is-in .cl-cta[data-cl-anim] { transition-delay: 0.24s; }
+.cl-sec.is-in .cl-link[data-cl-anim] { transition-delay: 0.3s; }
+.cl-sec.is-in .cl-photo[data-cl-anim] {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.cl-sec.is-in .cl-note[data-cl-anim] {
+  opacity: 0.85;
+  transform: rotate(-10deg) translateY(0);
 }
 
 /* --------------------------------------------------------------------------
-   2) Calm Showcase Wall (#wall) — 4 columns, ultra-gentle motion, pause btn
+   2) Calm Showcase Wall (#wall)
    -------------------------------------------------------------------------- */
 .wl-sec {
   background: #f5f7fa;
@@ -195,23 +225,6 @@
   font-weight: 500;
   letter-spacing: -0.03em;
   color: #161922;
-}
-
-.wl-controls {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.wl-marquee-tags {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  font-family: var(--font-mono, "Geist Mono", monospace);
-  font-size: 10.5px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #7b8496;
 }
 
 .wl-pause {
@@ -262,11 +275,12 @@
   will-change: transform;
   animation: wl-drift-up 46s linear infinite;
 }
-
 .wl-col--rev {
   animation-name: wl-drift-down;
   animation-duration: 52s;
 }
+.wl-col:nth-child(2) { margin-top: 26px; }
+.wl-col:nth-child(4) { margin-top: 40px; }
 
 .wl-sec.is-paused .wl-col,
 .wl-viewport:hover .wl-col {
@@ -277,7 +291,6 @@
   from { transform: translateY(0); }
   to { transform: translateY(-50%); }
 }
-
 @keyframes wl-drift-down {
   from { transform: translateY(-50%); }
   to { transform: translateY(0); }
@@ -294,27 +307,18 @@
   text-decoration: none;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
 }
-
 .wl-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 20px 40px -20px rgba(15, 23, 42, 0.28);
 }
-
-.wl-card img {
+.wl-card img,
+.wl-card--tall img {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: top center;
 }
-
-.wl-card--tall img {
-  aspect-ratio: 4 / 3;
-}
-
-.wl-col:nth-child(2) { margin-top: 26px; }
-.wl-col:nth-child(4) { margin-top: 40px; }
-
 .wl-card__pill {
   position: absolute;
   left: 50%;
@@ -332,12 +336,10 @@
   pointer-events: none;
   transition: opacity 0.26s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
-
 .wl-card:hover .wl-card__pill {
   opacity: 1;
   transform: translate(-50%, -50%);
 }
-
 .wl-card__cap {
   position: absolute;
   left: 10px;
@@ -353,51 +355,36 @@
   opacity: 0;
   transition: opacity 0.24s ease;
 }
+.wl-card:hover .wl-card__cap { opacity: 1; }
 
-.wl-card:hover .wl-card__cap {
-  opacity: 1;
-}
-
-/* Updated Hero Editorial Portrait Crisp Framing */
-.hero-avatar,
-img[src*="venkatesh-avatar"] {
-  object-fit: cover;
-  object-position: center 18%;
+/* Real brand SVG icons inside #experience Skills & Tools chips */
+.exp__chip img.exp__real-icon {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+  display: inline-block;
+  flex: none;
 }
 
 /* Responsive */
 @media (max-width: 960px) {
-  .cl-inner {
-    grid-template-columns: 1fr;
-  }
+  .cl-inner { grid-template-columns: 1fr; }
   .cl-note {
     position: static;
     transform: rotate(-4deg);
     margin-top: 8px;
     align-self: flex-end;
   }
-  .cl-visual {
-    flex-direction: column;
-  }
-  .wl-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .wl-col:nth-child(n+3) {
-    display: none;
-  }
+  .cl-visual { flex-direction: column; }
+  .wl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wl-col:nth-child(n+3) { display: none; }
 }
 
 @media (max-width: 540px) {
-  .wl-viewport {
-    height: 440px;
-  }
-  .wl-marquee-tags {
-    display: none;
-  }
+  .wl-viewport { height: 440px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .wl-col {
-    animation: none !important;
-  }
+  .wl-col { animation: none !important; }
+  .cl-sec [data-cl-anim] { opacity: 1; transform: none; transition: none; }
 }
